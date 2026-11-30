@@ -1,4 +1,4 @@
-version=1.0.2
-zip=ROZEN-patch-1.0.2.zip
-sha256=d70a26b93d67878728251ebfd2f8ca03f4db1fe12b7bf91794153858d6679194
-sig=ZsDKGfGrQz+3bSroKJo+L8TXn12MmcxAkMUMsWB3LAZfM0CuPPVghZXboxKhtj6lkTH7s86mjSASt6ejluLUiw==
+version=1.0.3
+zip=ROZEN-patch-1.0.3.zip
+sha256=5ffe780c07c958a220a521f7be5f6ad956a87d90f4c79da437e0a40fa6ad85e9
+sig=1s85XgBhqOopCzoUGn//GWUgUkLN4G4zaJ9eBMpfvjGIkDoOhvnLRxRho/xldoY+HVPL0LuXThphJOZX6bXZqQ==
